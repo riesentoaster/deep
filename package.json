@@ -43,7 +43,7 @@
     "react-dom": "^19.2.8",
     "react-hook-form": "^7.84.0",
     "react-i18next": "^17.0.11",
-    "react-router-dom": "^7.18.2",
+    "react-router-dom": "^7.18.7",
     "recharts": "^2.15.1",
     "sass": "^1.102.0",
     "seedrandom": "^3.0.5",
